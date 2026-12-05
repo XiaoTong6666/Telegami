@@ -23,11 +23,11 @@
     "name": "Forkgram (github)",
     "package_name": "org.forkclient.messenger.beta",
     "current_version": "12.9.2.0",
-    "latest_version": "13.4.4.0",
-    "latest_version_url": "https://github.com/forkgram/TelegramAndroid/releases/tag/13.4.4.0",
-    "source": "github",
-    "update_available": true,
-    "last_checked": "2026-12-04T00:51:43.880389+00:00"
+    "latest_version": "Unknown",
+    "latest_version_url": "",
+    "source": "none",
+    "update_available": false,
+    "last_checked": "2026-12-05T07:22:12.907633+00:00"
   },
   "org.forkgram.messenger": {
     "name": "Forkgram",
@@ -43,11 +43,11 @@
     "name": "Telegram (Official)",
     "package_name": "org.telegram.messenger",
     "current_version": "12.9.2",
-    "latest_version": "13.4.3",
+    "latest_version": "13.4.4",
     "latest_version_url": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-12-04T00:51:44.984304+00:00"
+    "last_checked": "2026-12-05T07:22:13.788416+00:00"
   },
   "org.telegram.messenger.beta": {
     "name": "Telegram Beta",

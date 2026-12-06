@@ -23,11 +23,11 @@
     "name": "Forkgram (github)",
     "package_name": "org.forkclient.messenger.beta",
     "current_version": "12.9.2.0",
-    "latest_version": "Unknown",
-    "latest_version_url": "",
-    "source": "none",
-    "update_available": false,
-    "last_checked": "2026-12-05T07:22:12.907633+00:00"
+    "latest_version": "13.4.5.0",
+    "latest_version_url": "https://github.com/forkgram/TelegramAndroid/releases/tag/13.4.5.0",
+    "source": "github",
+    "update_available": true,
+    "last_checked": "2026-12-06T07:08:48.683745+00:00"
   },
   "org.forkgram.messenger": {
     "name": "Forkgram",
@@ -53,31 +53,31 @@
     "name": "Telegram Beta",
     "package_name": "org.telegram.messenger.beta",
     "current_version": "12.9.2",
-    "latest_version": "13.4.2",
+    "latest_version": "13.4.3",
     "latest_version_url": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-beta/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-12-02T21:18:09.873231+00:00"
+    "last_checked": "2026-12-06T07:08:49.687503+00:00"
   },
   "org.telegram.messenger.web": {
     "name": "Telegram Web",
     "package_name": "org.telegram.messenger.web",
     "current_version": "12.9.2",
-    "latest_version": "13.4.2",
+    "latest_version": "13.4.4",
     "latest_version_url": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-web-version/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-12-02T21:18:10.364190+00:00"
+    "last_checked": "2026-12-06T07:08:50.246190+00:00"
   },
   "org.telegram.plus": {
     "name": "Plus Messenger",
     "package_name": "org.telegram.plus",
     "current_version": "12.9.2.0",
-    "latest_version": "13.2.2.1",
+    "latest_version": "13.4.3.0",
     "latest_version_url": "https://www.apkmirror.com/apk/rafalense/plus-messenger/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-11-19T07:04:36.405833+00:00"
+    "last_checked": "2026-12-06T07:08:50.790787+00:00"
   },
   "tw.nekomimi.nekogram": {
     "name": "Nekogram",

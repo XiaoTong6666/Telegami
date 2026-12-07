@@ -53,11 +53,11 @@
     "name": "Telegram Beta",
     "package_name": "org.telegram.messenger.beta",
     "current_version": "12.9.2",
-    "latest_version": "13.4.3",
+    "latest_version": "13.4.5",
     "latest_version_url": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram-beta/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-12-06T07:08:49.687503+00:00"
+    "last_checked": "2026-12-07T07:45:11.161199+00:00"
   },
   "org.telegram.messenger.web": {
     "name": "Telegram Web",
@@ -83,11 +83,11 @@
     "name": "Nekogram",
     "package_name": "tw.nekomimi.nekogram",
     "current_version": "12.9.2",
-    "latest_version": "13.4.1",
-    "latest_version_url": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.1",
+    "latest_version": "13.4.4",
+    "latest_version_url": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.4",
     "source": "github",
     "update_available": true,
-    "last_checked": "2026-12-04T00:51:46.135405+00:00"
+    "last_checked": "2026-12-07T07:45:12.575481+00:00"
   },
   "uz.unnarsx.cherrygram": {
     "name": "Cherrygram",

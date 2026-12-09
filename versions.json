@@ -23,11 +23,11 @@
     "name": "Forkgram (github)",
     "package_name": "org.forkclient.messenger.beta",
     "current_version": "12.9.2.0",
-    "latest_version": "13.4.5.0",
-    "latest_version_url": "https://github.com/forkgram/TelegramAndroid/releases/tag/13.4.5.0",
+    "latest_version": "13.4.7.0",
+    "latest_version_url": "https://github.com/forkgram/TelegramAndroid/releases/tag/13.4.7.0",
     "source": "github",
     "update_available": true,
-    "last_checked": "2026-12-06T07:08:48.683745+00:00"
+    "last_checked": "2026-12-09T10:58:36.207722+00:00"
   },
   "org.forkgram.messenger": {
     "name": "Forkgram",
@@ -43,11 +43,11 @@
     "name": "Telegram (Official)",
     "package_name": "org.telegram.messenger",
     "current_version": "12.9.2",
-    "latest_version": "13.4.6",
+    "latest_version": "13.4.5",
     "latest_version_url": "https://www.apkmirror.com/apk/telegram-fz-llc/telegram/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-12-08T10:44:05.409128+00:00"
+    "last_checked": "2026-12-09T10:58:37.136965+00:00"
   },
   "org.telegram.messenger.beta": {
     "name": "Telegram Beta",
@@ -83,11 +83,11 @@
     "name": "Nekogram",
     "package_name": "tw.nekomimi.nekogram",
     "current_version": "12.9.2",
-    "latest_version": "13.4.4",
-    "latest_version_url": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.4",
+    "latest_version": "13.4.6",
+    "latest_version_url": "https://github.com/Nekogram/Nekogram/releases/tag/v13.4.6",
     "source": "github",
     "update_available": true,
-    "last_checked": "2026-12-07T07:45:12.575481+00:00"
+    "last_checked": "2026-12-09T10:58:38.738474+00:00"
   },
   "uz.unnarsx.cherrygram": {
     "name": "Cherrygram",

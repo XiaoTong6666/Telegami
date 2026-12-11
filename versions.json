@@ -33,11 +33,11 @@
     "name": "Forkgram",
     "package_name": "org.forkgram.messenger",
     "current_version": "12.9.2.0",
-    "latest_version": "13.2.3.0",
+    "latest_version": "13.4.5.0",
     "latest_version_url": "https://www.apkmirror.com/apk/forkgram/forkgram-f-droid-version/",
     "source": "apkmirror",
     "update_available": true,
-    "last_checked": "2026-11-21T06:51:34.942565+00:00"
+    "last_checked": "2026-12-11T14:47:48.409826+00:00"
   },
   "org.telegram.messenger": {
     "name": "Telegram (Official)",

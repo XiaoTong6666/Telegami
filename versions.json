@@ -3,11 +3,11 @@
     "name": "Octogram",
     "package_name": "it.octogram.android",
     "current_version": "3.5.1_3801",
-    "latest_version": "3.5.1_3801",
-    "latest_version_url": "https://github.com/OctoGramApp/OctoGram/releases/tag/v3.5.1_3801",
+    "latest_version": "3.6.1_3840",
+    "latest_version_url": "https://github.com/OctoGramApp/OctoGram/releases/tag/v3.6.1_3840",
     "source": "github",
-    "update_available": false,
-    "last_checked": "2026-02-24T02:43:30.675805Z"
+    "update_available": true,
+    "last_checked": "2026-12-21T05:11:32.561676+00:00"
   },
   "nu.gpu.nagram": {
     "name": "NagramX",
